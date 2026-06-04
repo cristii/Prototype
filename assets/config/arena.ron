@@ -1,0 +1,9 @@
+(
+    grid_size_m: 1.0,
+    flat_zone_size: 18.0,
+    long_jump_gap: 5.0,
+    wall_bounce_wall_height: 5.0,
+    slope_angle_deg: 45.0,
+    slope_length: 8.0,
+    landing_zone_size: 12.0,
+)
